@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  🇦🇲 <a href="README.md">Հայերեն</a> | 🇬🇧 <b>English</b>
+  🇦🇲 <a href="README.hy.md">Հայերեն</a> | 🇬🇧 <b>English</b>
 </p>
 
 ---
@@ -97,15 +97,6 @@ TypeScript · Docker · Vue.js · Nuxt · jQuery
 - **Full-Stack Development — BeeOnCode** (7 months): front-end, back-end and databases
 - **Front-End Programming — ArmTech** (3 months): HTML, CSS, JavaScript, modern front-end frameworks
 - **C# Programming — PraxIt** (1 month): C# fundamentals, OOP and algorithms
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SayatAleksanyan&show_icons=true&theme=radical" width="48%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayatAleksanyan&layout=compact&theme=radical" width="48%" alt="Most Used Languages">
-</p>
 
 ---
 
