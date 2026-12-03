@@ -8,10 +8,6 @@
  🇬🇧 <a href="README.md">English</a> | 🇦🇲 <b>Հայերեն</b> |  🇷🇺 <a href="README.ru.md">Русский</a>
 </p>
 
-<p align="center">
-  🇬🇧 <a href="README.md">English</a> | 🇦🇲 <a href="README.hy.md">Հայերեն</a>  
-</p>
-
 ---
 
 ## 🔹 Իմ մասին
