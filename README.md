@@ -1,23 +1,26 @@
-<h1 align="center">Բարեւ, ես Սայաթ Ալեքսանյանն եմ! 👋</h1>
+<h1 align="center">Hi, I'm Sayat Aleksanyan! 👋</h1>
 
 <p align="center">
-  <b>🚀 Full-Stack Developer | React · Laravel · UI/UX</b>
+  <b>🚀 Full-Stack Developer | Laravel · PHP · React</b>
+</p>
+
+<p align="center">
+  🇦🇲 <a href="README.md">Հայերեն</a> | 🇬🇧 <b>English</b>
 </p>
 
 ---
 
-## 🔹 Իմ մասին
+## 🔹 About me
 
-- 💻 **Full-Stack ծրագրավորող եմ** 1 տարվա պրոֆեսիոնալ փորձով. ստեղծել եմ ամբողջական կայքեր՝ գրանցմամբ, ադմին վահանակով, email ծանուցումներով և դերերի կառավարմամբ (RBAC)
-- 👨‍🏫 **Ունեմ դասավանդման փորձ.** BeeOnCode-ում սկսնակներին դասավանդել եմ HTML, CSS, JavaScript, React և PHP
-- 🎨 Սիրում եմ UI/UX դիզայնը և հուսալի back-end լուծումները
-- 📚 **Նպատակ:** ստեղծել արագ, մատչելի և user-friendly վեբ հավելվածներ
-- 🌍 **Աշխատանք եմ փնտրում** որպես **Full-Stack Developer**, բաց եմ նաև Junior դիրքերի համար
-- 📩 Բաց եմ համագործակցության համար
+- 💻 **Full-Stack Developer** with a backend focus (Laravel, PHP, MySQL/PostgreSQL)
+- 👥 Worked in a team of 5–10 developers on 4–5 projects: maintained existing websites and built new ones from scratch
+- 👨‍🏫 Taught web development to about 50 students
+- 🌍 Looking for a **Full-Stack** role (also Backend/Laravel or Frontend/React); open to Junior positions
+- 📩 Open to collaboration
 
 ---
 
-## 🚀 Տեխնիկական հմտություններ
+## 🚀 Tech Stack
 
 ### 🔹 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -26,104 +29,88 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Sass](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-### 🔹 Backend և տվյալների բազաներ
+### 🔹 Backend & Databases
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**REST API · RBAC · Email ծանուցումներ**
+**REST API · RBAC · Email notifications**
 
-### 🔹 Գործիքներ
+### 🔹 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-### 🔹 Հիմնական ծանոթություն
-TypeScript · Docker · Vue.js · Nuxt · Bootstrap · jQuery
+### 🔹 Basic knowledge
+TypeScript · Docker · Vue.js · Nuxt · jQuery
 
 ---
 
-## 💼 Աշխատանքային փորձ
+## 💼 Work Experience
 
-### Full-Stack Developer — BeeOnCode
-**Հունվար 2026 – Հոկտեմբեր 2026** · 1 տարի
-- Մշակել եմ ամբողջական լրատվական և ինֆորմացիոն կայքեր (React, Laravel, PHP)
-- Իրականացրել եմ օգտատերերի գրանցում, ադմին վահանակ, իրական email ծանուցումներ և դերերի ու իրավունքների կառավարման համակարգ (RBAC)
-- Նախագծել և իրականացրել եմ REST API-ներ, աշխատել եմ MySQL և PostgreSQL տվյալների բազաների հետ
-- Գործող կայքերին ավելացրել եմ նոր ֆունկցիոնալ
+### Full-Stack Developer & Instructor — BeeOnCode
+**January 2026 – October 2026**
+- Worked in a team of 5–10 developers on 4–5 projects with a task-based workflow (task → implementation → code review → approval); completed several hundred tasks, from UI tweaks and API changes to new features and pages
+- Maintained and updated existing websites and built new ones from scratch with newer technologies (Laravel, PHP, React)
+- Implemented user registration, admin panels, email notifications (SMTP, Laravel queues) and a custom role-based access control (RBAC) system
+- Designed and built REST APIs; worked with MySQL and PostgreSQL databases
+- Deployed projects manually on Linux servers (Nginx)
+- Taught web development (HTML, CSS, JavaScript, React, PHP, Tailwind CSS, Bootstrap, SCSS, jQuery) individually and in groups; led practical sessions and an internship for 4–5 groups (about 50 students)
 
-### Web Developer — Evaluation Marketing Company
-**Փետրվար 2025 – Ներկա**
-- Օպտիմիզացրել եմ կայքերի կատարողականությունը՝ օգտագործելով Chrome DevTools
-- Ուղղել եմ UI սխալները գործող հավելվածներում
-- Իրականացրել եմ responsive դիզայնի ուղղումներ CSS/SCSS-ով
-- Համագործակցել եմ թիմի հետ՝ օգտատերերի փորձը բարելավելու համար
+> Project names are not disclosed under a confidentiality agreement.
+
+### Web Developer (part-time) — Evaluation Marketing Company
+**February 2025 – Present**
+- Maintain and update the company's websites on request
+- Monitored and optimized website performance using Chrome DevTools
+- Found and fixed UI bugs; implemented responsive design fixes with CSS/SCSS
 
 ### Web Developer Intern — Evaluation Marketing Company
-**Մայիս 2023 – Հունիս 2024**
-- Սպասարկել և թարմացրել եմ WordPress-ի վրա հիմնված կայքեր
-- Իրականացրել եմ WordPress-ի հիմնական հարմարեցումներ և թեստավորում
-- Մասնակցել եմ կատարողականության մոնիթորինգին և սխալների հայտնաբերմանը
-
-> Աշխատանքի ընթացքում մշակված որոշ կայքերի անունները չեմ նշում նախկին գործատուի հետ պայմանավորվածության պատճառով։
+**May 2024 – June 2024**
+- Maintained and updated WordPress-based websites
+- Performed basic WordPress customization and testing
+- Assisted with performance monitoring and bug identification
 
 ---
 
-## 👨‍🏫 Դասավանդում
+## 📂 Project
 
-### Դասավանդող — BeeOnCode
-**Հունվար 2026 – Հոկտեմբեր 2026**
-- Սկսնակների համար դասավանդել եմ **HTML, CSS, JavaScript, React և PHP**
-- Անցկացրել եմ ներածական դասեր **Tailwind CSS, Bootstrap, SCSS և jQuery** թեմաներով
-- Բարդ թեմաները բացատրել եմ պարզ լեզվով և գործնական օրինակներով
-
----
-
-## 📂 Նախագծեր
-
-| Նախագիծ | Նկարագրություն | Տեխնոլոգիաներ |
+| Project | Description | Tech |
 |---|---|---|
-| [evaluationmarketing.com](https://evaluationmarketing.com) | Թվային մարքեթինգի ընկերության բազմալեզու կայք՝ ծառայությունների և օնլայն դասընթացների էջերով, օգտատերերի մուտքի համակարգով և SEO օպտիմիզացիայով։ | Laravel, PHP, MySQL, Tailwind CSS |
+| [evaluationmarketing.com](https://evaluationmarketing.com) | Multilingual website of a digital marketing company: service and online course pages, user login, SEO optimization and an admin panel for adding new languages. Developed independently | Laravel, PHP |
 
 ---
 
-### 🌐 Evaluation Marketing — [evaluationmarketing.com](https://evaluationmarketing.com)
-Թվային մարքեթինգի ընկերության պաշտոնական կայք, Laravel-ի հիման վրա։
-- Բազմալեզու ինտերֆեյս 
-- Դասընթացների
-- Օգտատերերի մուտքի և գրանցման համակարգ
-- SEO օպտիմիզացիա՝ meta tags, Open Graph, canonical
-- Responsive դիզայն բոլոր սարքերի համար
+## 🎓 Education & Courses
+
+- **Armenian National Agrarian University** — Master's (2020–2021), Bachelor's (2015–2020)
+- **Full-Stack Development — BeeOnCode** (7 months): front-end, back-end and databases
+- **Front-End Programming — ArmTech** (3 months): HTML, CSS, JavaScript, modern front-end frameworks
+- **C# Programming — PraxIt** (1 month): C# fundamentals, OOP and algorithms
 
 ---
 
-## 🎓 Դասընթացներ
-
-- **Full-Stack Development — BeeOnCode** (7 ամիս). Front-end, back-end և տվյալների բազաներ
-- **Front-End Programming — ArmTech** (3 ամիս). HTML, CSS, JavaScript և ժամանակակից ֆրեյմվորքեր
-- **C# Programming — PraXIt** (1 ամիս). C#-ի հիմունքներ, OOP և ալգորիթմներ
-
----
-
-## 📈 GitHub վիճակագրություն
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SayatAleqsanyan&show_icons=true&theme=radical" width="48%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayatAleqsanyan&layout=compact&theme=radical" width="48%" alt="Most Used Languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=SayatAleksanyan&show_icons=true&theme=radical" width="48%" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayatAleksanyan&layout=compact&theme=radical" width="48%" alt="Most Used Languages">
 </p>
 
 ---
 
-## 📬 Կապ
+## 📬 Contact
 
 - 📩 **Email:** [sayad.aleksanyan0@gmail.com](mailto:sayad.aleksanyan0@gmail.com)
-- 💼 **LinkedIn:** [Սայաթ Ալեքսանյան](https://am.linkedin.com/in/%D1%81%D0%B0%D1%8F%D0%B4-%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D1%8F%D0%BD-96b558224)
-- 🐦 **Twitter:** [@SayadAleksanyan](https://x.com/SayadAleksanyan)
-- 📱 **Telegram:** [@SayatAleqsanyan](https://t.me/SayatAleqsanyan)
+- 💼 **LinkedIn:** [Sayat Aleksanyan](https://www.linkedin.com/in/sayat-aleksanyan/)
+- 📱 **Telegram:** [@SayatAleksanyan](https://t.me/SayatAleksanyan)
