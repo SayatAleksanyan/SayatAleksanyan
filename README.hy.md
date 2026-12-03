@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  🇦🇲 <b>Հայերեն</b> | 🇬🇧 <a href="README.en.md">English</a>
+  🇦🇲 <b>Հայերեն</b> | 🇬🇧 <a href="README.md">English</a>
 </p>
 
 ---
@@ -97,15 +97,6 @@ TypeScript · Docker · Vue.js · Nuxt · jQuery
 - **Full-Stack ծրագրավորում — BeeOnCode** (7 ամիս). front-end, back-end և տվյալների բազաներ
 - **Front-End ծրագրավորում — ArmTech** (3 ամիս). HTML, CSS, JavaScript, ժամանակակից ֆրեյմվորքեր
 - **C# ծրագրավորում — PraxIt** (1 ամիս). C#-ի հիմունքներ, OOP և ալգորիթմներ
-
----
-
-## 📈 GitHub վիճակագրություն
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SayatAleksanyan&show_icons=true&theme=radical" width="48%" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayatAleksanyan&layout=compact&theme=radical" width="48%" alt="Most Used Languages">
-</p>
 
 ---
 
