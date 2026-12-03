@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  🇦🇲 <a href="README.hy.md">Հայերեն</a> | 🇬🇧 <b>English</b>
+  🇬🇧 <b>English</b> | 🇦🇲 <a href="README.hy.md">Հայերեն</a> | 🇷🇺 <a href="README.ru.md">Русский</a>
 </p>
 
 ---
